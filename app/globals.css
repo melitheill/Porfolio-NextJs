@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+    /* --- PALETA DE COLORES --- */
+    /* Al definirlos aquí, Tailwind crea automáticamente las clases:
+       bg-primary, text-primary, border-primary, etc.
+       Y SÍ funcionará la opacidad (bg-primary/50) */
+
+    --color-primary: #331c52;
+    --color-primary-dark: #291C3A;
+    --color-primary-light: #8121D0;
+
+    --color-bg: #ffffff;
+    --color-text-main: #1f1f1f;
+    --color-text-secondary: #6b6b6b;
+
+    --color-border: #e5e5e5;
+
+    /* --- BREAKPOINTS --- */
+    --breakpoint-xs: 20rem;
+    --breakpoint-s: 30rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Configuraciones globales básicas */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    background-color:white; /* Puedes usar las variables en CSS puro también */
+    color: var(--color-text-main);
+    margin: 0;
+    padding: 0;
 }
